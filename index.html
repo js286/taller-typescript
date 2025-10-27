@@ -12,21 +12,30 @@
 
   <body>
     <div class="container mt-4">
-      <h2 class="text-center mb-4">TV Series List</h2>
+      <h2 class="text-center mb-4">TV Series App</h2>
 
-      <table class="table table-striped table-bordered">
-        <thead class="thead-dark">
-          <tr>
-            <th>ID</th>
-            <th>Name</th>
-            <th>Channel</th>
-            <th>Seasons</th>
-          </tr>
-        </thead>
-        <tbody id="series"></tbody>
-      </table>
+      <div class="row">
+        
+        <div class="col-md-8">
+          <table class="table table-striped table-bordered">
+            <thead class="thead-dark">
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Channel</th>
+                <th>Seasons</th>
+              </tr>
+            </thead>
+            <tbody id="series"></tbody>
+          </table>
 
-      <p id="average-seasons" class="font-weight-bold text-right mt-3"></p>
+          <p id="average-seasons" class="font-weight-bold text-right mt-3"></p>
+        </div>
+
+        <div class="col-md-4">
+          <div id="series-detail"></div>
+        </div>
+      </div>
     </div>
 
     <script type="module" src="./dist/main.js"></script>
